@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mc-green: #44b34a;
+  --color-mc-dark: #1a1a2e;
+  --color-mc-darker: #0f0f1a;
+  --color-mc-accent: #7c3aed;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+@keyframes pulse-glow {
+  0%, 100% { box-shadow: 0 0 5px rgba(68, 179, 74, 0.5); }
+  50% { box-shadow: 0 0 20px rgba(68, 179, 74, 0.8); }
+}
+
+.mc-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
